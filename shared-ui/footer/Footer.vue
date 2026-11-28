@@ -61,6 +61,7 @@ const date = new Date().getFullYear()
           >
             (source code)
           </a>
+          .<br> Don’t use my content to train your LLMs.
         </span>
       </div>
 
