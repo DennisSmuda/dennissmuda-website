@@ -33,7 +33,10 @@ By default, everything inside the api-directory will get picked up as an actual 
 ```js
 // api/users/index.js
 
-const users = [{ name: 'Jane Doe' }, { name: 'Max Poe' }] // hardcoded users for now
+const users = [
+  { name: 'Jane Doe' },
+  { name: 'Max Poe' }
+] // hardcoded users for now
 
 async function getUsers(req, res) {
   res.json({ users })

@@ -55,7 +55,9 @@ describe('feature: Letter', () => {
     const style = path.attributes('style') as string
     const rotationPattern = /rotate: (-?\d+(?:\.\d*)?)deg/
     const match = style.match(rotationPattern)
-    const rotation = match ? Number.parseFloat(match[1]) : 0
+    const rotation = match
+      ? Number.parseFloat(match[1])
+      : 0
 
     wrapper.trigger('mouseleave')
     await delay(150)
