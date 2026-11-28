@@ -15,15 +15,7 @@ vi.mock('~/entities/post/model/usePosts', () => ({
 }))
 
 function mountAllPosts() {
-  return mount(AllPosts, {
-    global: {
-      stubs: {
-        NuxtLink: {
-          template: '<a><slot /></a>',
-        },
-      },
-    },
-  })
+  return mount(AllPosts)
 }
 
 describe('feature: AllPosts', () => {
@@ -45,7 +37,7 @@ describe('feature: AllPosts', () => {
     const post = wrapper.findAll('a').at(0) as DOMWrapper<Element>
     await post.trigger('click')
 
-    expect(post.attributes('to')).toBe(MOCK_POSTS[0].path)
+    expect(post.attributes('href')).toBe(MOCK_POSTS[0].path)
     wrapper.unmount()
   })
 
@@ -72,7 +64,7 @@ describe('feature: AllPosts', () => {
       expect(post.find('p').text()).toContain(description)
 
       const link = wrapper.findAll('a').at(index) as DOMWrapper<Element>
-      expect(link.attributes('to')).toBe(path)
+      expect(link.attributes('href')).toBe(path)
 
       wrapper.unmount()
     })
