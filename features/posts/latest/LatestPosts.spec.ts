@@ -15,15 +15,7 @@ vi.mock('~/entities/post/model/usePosts', () => ({
 }))
 
 function mountLatestPosts() {
-  return mount(LatestPosts, {
-    global: {
-      stubs: {
-        NuxtLink: {
-          template: '<a><slot /></a>',
-        },
-      },
-    },
-  })
+  return mount(LatestPosts)
 }
 
 describe('feature: LatestPosts', () => {
@@ -42,7 +34,7 @@ describe('feature: LatestPosts', () => {
 
   it('has a link to the blog page', () => {
     const wrapper = mountLatestPosts()
-    const link = wrapper.find('a[to="/blog"]')
+    const link = wrapper.find('a[href="/blog"]')
     expect(link.exists()).toBe(true)
     wrapper.unmount()
   })
@@ -65,7 +57,7 @@ describe('feature: LatestPosts', () => {
       expect(post.find('span').text()).toContain(createdAt)
 
       const link = wrapper.findAll('a').at(index) as DOMWrapper<Element>
-      expect(link.attributes('to')).toBe(path)
+      expect(link.attributes('href')).toBe(path)
 
       wrapper.unmount()
     })
