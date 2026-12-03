@@ -23,7 +23,7 @@
     "@vueuse/core": "^15.1.0",
     "better-sqlite3": "^13.2.0",
     "motion-v": "^2.13.0",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "vue": "latest",
     "vue-router": "latest"
   },
