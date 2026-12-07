@@ -30,7 +30,7 @@
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@nuxt/test-utils": "^4.3.4",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/typography": "^0.5.20",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
