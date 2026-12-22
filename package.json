@@ -18,7 +18,7 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/fonts": "^1.2.2",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/sitemap": "^9.4.0",
+    "@nuxtjs/sitemap": "^9.4.1",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@vueuse/core": "^15.1.0",
     "better-sqlite3": "^13.2.0",
@@ -30,7 +30,7 @@
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@nuxt/test-utils": "^4.5.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/typography": "^0.5.20",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
