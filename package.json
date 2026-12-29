@@ -15,7 +15,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/fonts": "^1.2.2",
     "@nuxtjs/color-mode": "^4.2.0",
     "@nuxtjs/sitemap": "^9.4.1",
